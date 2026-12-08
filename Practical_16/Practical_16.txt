@@ -1,0 +1,9 @@
+Practical 16: CSS Pseudo-Classes and Pseudo-Elements
+
+Aim
+Develop any webpage with pseudo -classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Relevant details
+Source: 2610990030_Lakshita_ThakurIWT.pdf, Experiment 16.
+Student: Lakshita Thakur | Roll No.: 2610990030 | Group: G9A | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
