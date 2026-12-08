@@ -1,0 +1,9 @@
+Practical 3: Semantic Department Webpage
+
+Aim
+Build a department webpage using semantic HTML5 elements such as <header>,<nav>,<section>,<article>,<aside> and <footer>
+
+Relevant details
+Source: 2610990030_Lakshita_ThakurIWT.pdf, Experiment 3.
+Student: Lakshita Thakur | Roll No.: 2610990030 | Group: G9A | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
