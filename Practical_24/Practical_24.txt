@@ -1,0 +1,9 @@
+Practical 24: Responsive Website Mini Project
+
+Aim
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Relevant details
+Source: 2610990030_Lakshita_ThakurIWT.pdf, Experiment 24.
+Student: Lakshita Thakur | Roll No.: 2610990030 | Group: G9A | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
