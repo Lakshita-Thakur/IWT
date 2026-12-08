@@ -1,0 +1,9 @@
+Practical 2: HTML5 Personal Profile
+
+Aim
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Relevant details
+Source: 2610990030_Lakshita_ThakurIWT.pdf, Experiment 2.
+Student: Lakshita Thakur | Roll No.: 2610990030 | Group: G9A | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
