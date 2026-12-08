@@ -1,0 +1,9 @@
+Practical 13: CSS Product Card Box Model
+
+Aim
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Relevant details
+Source: 2610990030_Lakshita_ThakurIWT.pdf, Experiment 13.
+Student: Lakshita Thakur | Roll No.: 2610990030 | Group: G9A | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
